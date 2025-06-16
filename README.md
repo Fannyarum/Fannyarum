@@ -36,3 +36,7 @@ A passionate frontend developer from Indonesia, with experience in backend devel
 ### Achievements:
 [![trophy](https://github-profile-trophy.vercel.app/?username=Fannyarum&theme=white)](https://github.com/ryo-ma/github-profile-trophy)
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Fannyarum&label=Profile+Views&color=blue" alt="Fannyarum" />
+</p>
+
