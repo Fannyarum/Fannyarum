@@ -35,9 +35,9 @@ Passionate about building clean web interfaces, exploring computer networks, and
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Design, OS & Networking**
+**Design, Virtualization & Networking**
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -48,11 +48,10 @@ Passionate about building clean web interfaces, exploring computer networks, and
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Fannyarum&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Fannyarum&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=Fannyarum&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fannyarum&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
