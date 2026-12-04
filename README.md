@@ -9,8 +9,6 @@ Passionate about building clean web interfaces, exploring computer networks, and
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fannysia-arum-sari-579380342/)
 [![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://fllfrtnr7.blogspot.com/)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Fannyarum&label=Profile%20Views&color=0e75b6&style=flat-square)
-
 </div>
 
 ---
