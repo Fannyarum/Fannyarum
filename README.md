@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi 👋, I'm Fannysia Arum Sari
-**Computer Engineering Student • Web Developer • Networking & UI/UX Enthusiast**
+**Computer Engineering Student • Web Developer • Networking Enthusiast**
 
 Passionate about building clean web interfaces, exploring computer networks, and crafting practical tech solutions from Indonesia 🇮🇩
 
@@ -12,14 +12,6 @@ Passionate about building clean web interfaces, exploring computer networks, and
 ![Profile Views](https://komarev.com/ghpvc/?username=Fannyarum&label=Profile%20Views&color=0e75b6&style=flat-square)
 
 </div>
-
----
-
-### 🚀 About Me
-- 🎓 Computer Engineering Undergraduate at **Universitas Sriwijaya**
-- 💻 Focusing on **Frontend & Backend Web Development**, **Computer Networking**, and **UI/UX Design**
-- 🌱 Currently exploring **Machine Learning (Computer Vision)** and **Big Data Analytics**
-- 👯 Open to collaborating on web projects, IoT, and UI/UX design
 
 ---
 
