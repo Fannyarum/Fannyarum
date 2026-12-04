@@ -1,42 +1,58 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Fannyarum/Fannyarum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Hi 👋, I'm Fannysia Arum Sari
-A passionate frontend developer from Indonesia, with experience in backend development as well
+**Computer Engineering Student • Web Developer • Networking & UI/UX Enthusiast**
+
+Passionate about building clean web interfaces, exploring computer networks, and crafting practical tech solutions from Indonesia 🇮🇩
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fannysiarum/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fannysia-arum-sari-579380342/)
+[![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://fllfrtnr7.blogspot.com/)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Fannyarum&label=Profile%20Views&color=0e75b6&style=flat-square)
+
+</div>
 
 ---
 
-### Connect with me:
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/fannysiarum/)
-[![Blogger](https://img.shields.io/badge/-Blogger-F57C00?style=flat-square&logo=Blogger&logoColor=white)](https://fllfrtnr7.blogspot.com/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/fannysia-arum-sari-579380342/)
-
+### 🚀 About Me
+- 🎓 Computer Engineering Undergraduate at **Universitas Sriwijaya**
+- 💻 Focusing on **Frontend & Backend Web Development**, **Computer Networking**, and **UI/UX Design**
+- 🌱 Currently exploring **Machine Learning (Computer Vision)** and **Big Data Analytics**
+- 👯 Open to collaborating on web projects, IoT, and UI/UX design
 
 ---
 
-### GitHub Stats:
-![Fannyarum's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fannyarum&show_icons=true&theme=light)
+### 🛠️ Tech Stack & Tools
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fannyarum&layout=compact&theme=light)
+**Web & Programming**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+**Design, OS & Networking**
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Achievements:
-[![trophy](https://github-profile-trophy.vercel.app/?username=Fannyarum&theme=white)](https://github.com/ryo-ma/github-profile-trophy)
+---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Fannyarum&label=Profile+Views&color=blue" alt="Fannyarum" />
-</p>
+### 📊 GitHub Activity & Stats
 
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Fannyarum&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Fannyarum&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Fannyarum&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
