@@ -52,7 +52,7 @@ Passionate about building clean web interfaces, exploring computer networks, and
 
 <br/><br/>
 
-![Public Repos](https://img.shields.io/github/followers/Fannyarum?style=for-the-badge&logo=github&label=Followers&color=1f2328)
+![Total Repos](https://img.shields.io/github/repos/Fannyarum?style=for-the-badge&logo=github&label=Total%20Repos&color=1f2328)
 ![Following](https://img.shields.io/github/following/Fannyarum?style=for-the-badge&logo=github&label=Following&color=1f2328)
 ![Profile Views](https://komarev.com/ghpvc/?username=Fannyarum&label=Profile%20Views&style=for-the-badge&color=0e75b6)
 
